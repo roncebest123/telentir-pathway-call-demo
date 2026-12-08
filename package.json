@@ -1,0 +1,28 @@
+{
+  "name": "telentir-pathway-call-demo",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "jest"
+  },
+  "dependencies": {
+    "next": "13.0.0",
+    "react": "18.0.0",
+    "react-dom": "18.0.0",
+    "@silyze/telentir-sdk": "latest",
+    "@testing-library/react": "^13.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "typescript": "latest",
+    "@types/react": "latest",
+    "jest-environment-jsdom": "^29.0.0"
+  },
+  "keywords": ["telentir", "voice-ai", "ai-agents", "calls", "workflows", "typescript", "conversational", "pathway", "call", "demo"],
+  "author": "Your Name",
+  "license": "MIT"
+}
